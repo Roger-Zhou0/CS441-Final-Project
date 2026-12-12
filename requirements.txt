@@ -1,0 +1,7 @@
+# Core (needed to reproduce the experiments and run scripts/autotune.py).
+# scikit-learn is pinned because models/*.pkl were saved with this version.
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
